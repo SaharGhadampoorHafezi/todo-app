@@ -1,0 +1,24 @@
+{
+  "name": "todo-app",
+  "version": "1.0.0",
+  "description": "an assignment for my node.js bootcamp",
+  "homepage": "https://github.com/SaharGhadampoorHafezi/todo-app#readme",
+  "bugs": {
+    "url": "https://github.com/SaharGhadampoorHafezi/todo-app/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SaharGhadampoorHafezi/todo-app.git"
+  },
+  "license": "ISC",
+  "author": "Sahar Ghadampoor Hafezi",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon node server.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.18.0"
+  }
+}
